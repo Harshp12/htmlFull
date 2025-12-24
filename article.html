@@ -1,0 +1,207 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Siggi – Hero Section</title>
+
+  <!-- Bootstrap 5 CDN -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+
+  <style>
+    body {
+      font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+    }
+
+    .hero {
+      min-height: 100vh;
+      display: flex;
+      align-items: center;
+    }
+
+    .badge-custom {
+      background: #eef5ff;
+      color: #2563eb;
+      padding: 10px 16px;
+      border-radius: 8px;
+      display: inline-block;
+      font-weight: 500;
+      margin-bottom: 20px;
+    }
+
+    .hero-title {
+      font-size: 52px;
+      font-weight: 700;
+      line-height: 1.2;
+      color: #222;
+    }
+
+    /* .highlight {
+      position: relative;
+      display: inline-block;
+    }
+
+    .highlight::after {
+      content: "";
+      position: absolute;
+      left: -10px;
+      bottom: -8px;
+      width: 110%;
+      height: 14px;
+      border: 2px solid #fbbf24;
+      border-radius: 50%;
+    } */
+ .professional-wrap {
+      position: relative;
+      display: inline-block;
+      padding: 10px 40px;
+    }
+
+     .professional-wrap::before {
+      content: "";
+      position: absolute;
+      top: 45%;
+      left: 45%;
+      width: 90%;
+      height: 100%;
+      border: 2px solid #f5b400; 
+      border-radius: 50%;
+      transform: translate(-50%, -50%);
+    }
+    .professional-wrap {
+      position: relative;
+      font-size: 48px;
+      font-weight: 700;
+      color: #222;
+      z-index: 1;
+    }
+    .hero-text {
+      color: #777;
+      margin-top: 20px;
+      max-width: 450px;
+    }
+
+    .btn-custom {
+      background: #10cfa6;
+      color: #fff;
+      padding: 12px 28px;
+      border-radius: 6px;
+      font-weight: 600;
+      margin-top: 25px;
+    }
+
+    .btn-custom:hover {
+      background: #0fb091;
+      color: #fff;
+    }
+  </style>
+</head>
+<body>
+
+<!-- HEADER -->
+<nav class="navbar navbar-light bg-white py-3">
+  <div class="container">
+    <a class="navbar-brand fw-bold" href="#">
+      Siggi
+    </a>
+
+    <ul class="navbar-nav ms-auto">
+      <li class="nav-item">
+        <a class="nav-link fw-semibold" href="#">Home</a>
+      </li>
+    </ul>
+  </div>
+</nav>
+
+<!-- HERO SECTION -->
+<section class="hero">
+  <div class="container">
+    <div class="row align-items-center">
+
+      <!-- LEFT CONTENT -->
+      <div class="col-md-6">
+        <span class="badge-custom">
+          Hello. My name is Siggi!
+        </span>
+
+        <h1 class="hero-title">
+          Live Classes for <br>
+          <span class="professional-wrap">Professional</span><br>
+          Courses.
+        </h1>
+
+        <p class="hero-text">
+          Lorem ipsum dolor sit amet, consectetur adipiscing elit.
+          Sed quis ante condimentum, pulvinar lorem eget.
+        </p>
+
+        <a href="#" class="btn btn-custom">
+          Get Started Today
+        </a>
+      </div>
+
+      <!-- RIGHT IMAGE (OPTIONAL) -->
+      <div class="col-md-6 text-center">
+        <!-- Image here if needed -->
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+
+<div class="container my-5">
+  <div class="row g-4">
+
+    <!-- Card 1 -->
+    <div class="col-md-4">
+      <div class="service-card">
+        <img src="/Images/item-1.jpg" class="img-fluid service-img">
+        <div class="service-content text-center">
+          <h4>Coaching</h4>
+          <p>
+            Suspendisse tincidunt quam ligula dapibus iaculis.
+            Morbi a ultricies elit. Euismod massa in.
+          </p>
+          <a href="#" class="circle-btn">
+            →
+          </a>
+        </div>
+      </div>
+    </div>
+
+    <!-- Card 2 -->
+    <div class="col-md-4">
+      <div class="service-card">
+        <img src="/Images/item-2.jpg" class="img-fluid service-img">
+        <div class="service-content text-center">
+          <h4>Consulting</h4>
+          <p>
+            Nulla et odio convallis, consectetur massa ut,
+            tempor ex. Suspendisse posuere tellus eu.
+          </p>
+          <a href="#" class="circle-btn">
+            →
+          </a>
+        </div>
+      </div>
+    </div>
+
+    <div class="col-md-4">
+      <div class="service-card">
+        <img src="/Images/item-3.jpg" class="img-fluid service-img">
+        <div class="service-content text-center">
+          <h4>Consulting</h4>
+          <p>
+            Nulla et odio convallis, consectetur massa ut,
+            tempor ex. Suspendisse posuere tellus eu.
+          </p>
+          <a href="#" class="circle-btn">
+            →
+          </a>
+        </div>
+      </div>
+    </div>
+
+</body>
+</html>

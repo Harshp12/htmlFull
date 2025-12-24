@@ -1,0 +1,26 @@
+.testimonials-section {
+  background: #ffffff;
+}
+
+.testimonials-badge {
+  background: #eef3ff;
+  color: #2f6bff;
+  font-size: 14px;
+  font-weight: 500;
+  padding: 6px 14px;
+  border-radius: 6px;
+}
+
+.testimonials-title {
+  font-size: 44px;
+  font-weight: 700;
+  color: #111;
+}
+
+.testimonials-text {
+  max-width: 720px;
+  margin: auto;
+  font-size: 18px;
+  color: #666;
+  line-height: 1.7;
+}
